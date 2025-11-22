@@ -1,0 +1,202 @@
+/* =========================================
+   NEXTGEN SCHOLARS - MAIN STYLESHEET
+   Theme: Academic Professional
+   Colors: Navy (#0a2540), Gold (#FFD700), Light Gray (#f8f9fa)
+   ========================================= */
+
+/* --- GLOBAL SETTINGS --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa; /* Light Gray Background */
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700; /* Bold Headings */
+    color: #0a2540;   /* Navy Text */
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar-custom {
+    background-color: #0a2540; /* Deep Navy Blue */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+    margin-right: 10px;
+    transition: color 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: #FFD700; /* Gold on Hover/Active */
+}
+
+/* Custom 'Go Premium' Button in Navbar */
+.btn-premium {
+    background-color: #FFD700;
+    color: #0a2540;
+    font-weight: 700;
+    border-radius: 50px; /* Pill shape */
+    padding: 8px 25px;
+    border: 2px solid #FFD700;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    background-color: #fff; /* White on hover */
+    color: #0a2540;
+    border-color: #fff;
+    transform: translateY(-2px);
+}
+
+/* --- HERO SECTION (Landing) --- */
+.hero-section {
+    /* Linear Gradient: Navy to slightly lighter Blue */
+    background: linear-gradient(135deg, #0a2540 0%, #163b63 100%);
+    color: white;
+    padding: 100px 0;
+    position: relative;
+}
+
+.hero-section h1 {
+    color: white; /* Override global h1 color */
+}
+
+.hero-section .lead {
+    color: rgba(255,255,255,0.85);
+    font-weight: 400;
+}
+
+/* Hero Buttons */
+.btn-hero-primary {
+    background-color: #FFD700;
+    color: #0a2540;
+    font-weight: 600;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+}
+
+.btn-hero-primary:hover {
+    background-color: #ffe033;
+    color: #0a2540;
+}
+
+.btn-hero-outline {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 8px;
+}
+
+.btn-hero-outline:hover {
+    background-color: white;
+    color: #0a2540;
+}
+
+/* --- SUBJECT CARDS (Grid) --- */
+.subject-card {
+    background: white;
+    border: none;
+    border-radius: 15px; /* Rounded corners as requested */
+    padding: 20px;
+    transition: all 0.3s ease; /* Smooth animation */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Hover Effect: Move up and increase shadow */
+.subject-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card-icon-wrapper {
+    color: #0a2540;
+    margin-bottom: 15px;
+    transition: color 0.3s;
+}
+
+.subject-card:hover .card-icon-wrapper {
+    color: #FFD700; /* Icon turns gold on hover */
+}
+
+.btn-card {
+    color: #0a2540;
+    border: 2px solid #0a2540;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.btn-card:hover {
+    background-color: #0a2540;
+    color: white;
+}
+
+/* --- MODAL (Resource Viewer) --- */
+/* We will use this in Step 3 when we add the Modal via HTML/JS */
+.modal-header {
+    background-color: #0a2540;
+    color: white;
+    border-bottom: 4px solid #FFD700;
+}
+
+.modal-title {
+    color: white;
+}
+
+.btn-close-white {
+    filter: invert(1); /* Makes the 'x' button white */
+}
+
+/* Modal Tabs styling */
+.nav-tabs .nav-link {
+    color: #0a2540;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0a2540;
+    font-weight: 700;
+    border-bottom: 3px solid #0a2540;
+}
+
+/* List items inside the modal */
+.resource-list-item {
+    border-left: 4px solid transparent;
+    transition: all 0.2s;
+}
+
+.resource-list-item:hover {
+    background-color: #f1f1f1;
+    border-left: 4px solid #FFD700;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #0a2540;
+    color: rgba(255,255,255,0.7);
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #FFD700;
+    transition: opacity 0.3s;
+}
+
+footer a:hover {
+    color: #fff;
+    text-decoration: none;
+}
